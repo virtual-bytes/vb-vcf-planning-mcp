@@ -1,0 +1,39 @@
+{
+  "name": "vb-vcf-planning-mcp",
+  "version": "0.1.0",
+  "description": "VMware Cloud Foundation planning for AI agents: upgrade paths, bills of materials and core licensing, from the VirtualBytes tools.",
+  "type": "module",
+  "bin": {
+    "vb-vcf-planning-mcp": "server.js"
+  },
+  "files": [
+    "server.js",
+    "model.generated.js"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "vmware",
+    "vcf",
+    "vmware-cloud-foundation",
+    "upgrade",
+    "licensing",
+    "vsan"
+  ],
+  "author": "VirtualBytes",
+  "license": "SEE LICENSE IN LICENSE",
+  "homepage": "https://tools.virtualbytes.io/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/virtual-bytes/vb-vcf-planning-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/virtual-bytes/vb-vcf-planning-mcp/issues"
+  }
+}

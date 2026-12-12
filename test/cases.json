@@ -1,0 +1,834 @@
+{
+ "license": [
+  [
+   "KB core example: 2×8 and 2×24 → 80 cores",
+   {
+    "product": "vcf",
+    "unit": "tib",
+    "rows": [
+     {
+      "name": "A",
+      "hosts": "1",
+      "sockets": "2",
+      "cores": "8",
+      "raw": "0"
+     },
+     {
+      "name": "B",
+      "hosts": "1",
+      "sockets": "2",
+      "cores": "24",
+      "raw": "0"
+     }
+    ]
+   },
+   [
+    80,
+    64,
+    16,
+    2,
+    80,
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "CPU under the minimum: 3 hosts × 1 × 6 cores licensed as 16",
+   {
+    "product": "vcf",
+    "unit": "tib",
+    "rows": [
+     {
+      "name": "",
+      "hosts": "3",
+      "sockets": "1",
+      "cores": "6",
+      "raw": "0"
+     }
+    ]
+   },
+   [
+    48,
+    18,
+    30,
+    3,
+    48,
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "CPU over the minimum: every core counts",
+   {
+    "product": "vcf",
+    "unit": "tib",
+    "rows": [
+     {
+      "name": "",
+      "hosts": "4",
+      "sockets": "2",
+      "cores": "32",
+      "raw": "0"
+     }
+    ]
+   },
+   [
+    256,
+    256,
+    0,
+    0,
+    256,
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "exactly 16 cores: nothing added",
+   {
+    "product": "vvf",
+    "unit": "tib",
+    "rows": [
+     {
+      "name": "",
+      "hosts": "2",
+      "sockets": "2",
+      "cores": "16",
+      "raw": "0"
+     }
+    ]
+   },
+   [
+    64,
+    64,
+    0,
+    0,
+    16,
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "VCF 1 TiB per core: 96 cores, 149.76 TiB → 54 TiB add-on (KB table)",
+   {
+    "product": "vcf",
+    "unit": "tib",
+    "rows": [
+     {
+      "name": "",
+      "hosts": "3",
+      "sockets": "2",
+      "cores": "16",
+      "raw": "149.76"
+     }
+    ]
+   },
+   [
+    96,
+    96,
+    0,
+    0,
+    96,
+    149.76,
+    54,
+    0
+   ]
+  ],
+  [
+   "VVF 0.25 TiB per core: same cluster → 126 TiB add-on (KB table)",
+   {
+    "product": "vvf",
+    "unit": "tib",
+    "rows": [
+     {
+      "name": "",
+      "hosts": "3",
+      "sockets": "2",
+      "cores": "16",
+      "raw": "149.76"
+     }
+    ]
+   },
+   [
+    96,
+    96,
+    0,
+    0,
+    24,
+    149.76,
+    126,
+    0
+   ]
+  ],
+  [
+   "VCF 144 cores, 184.32 TiB → 41 TiB add-on (KB table)",
+   {
+    "product": "vcf",
+    "unit": "tib",
+    "rows": [
+     {
+      "name": "",
+      "hosts": "3",
+      "sockets": "2",
+      "cores": "24",
+      "raw": "184.32"
+     }
+    ]
+   },
+   [
+    144,
+    144,
+    0,
+    0,
+    144,
+    184.32,
+    41,
+    0
+   ]
+  ],
+  [
+   "VVF 144 cores, 184.32 TiB → 149 TiB add-on (KB table)",
+   {
+    "product": "vvf",
+    "unit": "tib",
+    "rows": [
+     {
+      "name": "",
+      "hosts": "3",
+      "sockets": "2",
+      "cores": "24",
+      "raw": "184.32"
+     }
+    ]
+   },
+   [
+    144,
+    144,
+    0,
+    0,
+    36,
+    184.32,
+    149,
+    0
+   ]
+  ],
+  [
+   "VVF under minimum: 1 × 6 cores, 25.178 TiB → 14 TiB add-on (KB table)",
+   {
+    "product": "vvf",
+    "unit": "tib",
+    "rows": [
+     {
+      "name": "",
+      "hosts": "3",
+      "sockets": "1",
+      "cores": "6",
+      "raw": "25.178"
+     }
+    ]
+   },
+   [
+    48,
+    18,
+    30,
+    3,
+    12,
+    25.178,
+    14,
+    0
+   ]
+  ],
+  [
+   "VCF with capacity to spare: no add-on",
+   {
+    "product": "vcf",
+    "unit": "tib",
+    "rows": [
+     {
+      "name": "",
+      "hosts": "3",
+      "sockets": "1",
+      "cores": "16",
+      "raw": "11.52"
+     }
+    ]
+   },
+   [
+    48,
+    48,
+    0,
+    0,
+    48,
+    11.52,
+    0,
+    0
+   ]
+  ],
+  [
+   "VVF rounds included TiB up: 18 cores × 0.25 = 4.5 → 5",
+   {
+    "product": "vvf",
+    "unit": "tib",
+    "rows": [
+     {
+      "name": "",
+      "hosts": "1",
+      "sockets": "1",
+      "cores": "18",
+      "raw": "5"
+     }
+    ]
+   },
+   [
+    18,
+    18,
+    0,
+    0,
+    5,
+    5,
+    0,
+    0
+   ]
+  ],
+  [
+   "pooled: 30 + 45 TiB across two clusters → 75 TiB raw",
+   {
+    "product": "vcf",
+    "unit": "tib",
+    "rows": [
+     {
+      "name": "",
+      "hosts": "2",
+      "sockets": "2",
+      "cores": "16",
+      "raw": "30"
+     },
+     {
+      "name": "",
+      "hosts": "2",
+      "sockets": "2",
+      "cores": "8",
+      "raw": "45"
+     }
+    ]
+   },
+   [
+    128,
+    96,
+    32,
+    4,
+    128,
+    75,
+    0,
+    0
+   ]
+  ],
+  [
+   "cluster needing a vSAN add-on: pooled shortfall",
+   {
+    "product": "vvf",
+    "unit": "tib",
+    "rows": [
+     {
+      "name": "mgmt",
+      "hosts": "4",
+      "sockets": "2",
+      "cores": "16",
+      "raw": "61.44"
+     },
+     {
+      "name": "wld01",
+      "hosts": "6",
+      "sockets": "2",
+      "cores": "24",
+      "raw": "184.32"
+     }
+    ]
+   },
+   [
+    416,
+    416,
+    0,
+    0,
+    104,
+    245.76,
+    142,
+    0
+   ]
+  ],
+  [
+   "TB entered: 100 TB = 90.95 TiB",
+   {
+    "product": "vvf",
+    "unit": "tb",
+    "rows": [
+     {
+      "name": "",
+      "hosts": "4",
+      "sockets": "2",
+      "cores": "16",
+      "raw": "100"
+     }
+    ]
+   },
+   [
+    128,
+    128,
+    0,
+    0,
+    32,
+    90.94947,
+    59,
+    0
+   ]
+  ],
+  [
+   "bad row is left out of the totals",
+   {
+    "product": "vcf",
+    "unit": "tib",
+    "rows": [
+     {
+      "name": "",
+      "hosts": "4",
+      "sockets": "2",
+      "cores": "16",
+      "raw": "0"
+     },
+     {
+      "name": "",
+      "hosts": "x",
+      "sockets": "2",
+      "cores": "16",
+      "raw": "0"
+     },
+     {
+      "name": "",
+      "hosts": "1",
+      "sockets": "0",
+      "cores": "16",
+      "raw": "0"
+     }
+    ]
+   },
+   [
+    128,
+    128,
+    0,
+    0,
+    128,
+    0,
+    0,
+    2
+   ]
+  ],
+  [
+   "raw typed with a decimal comma: 61,44 and 1 234,5",
+   {
+    "product": "vcf",
+    "unit": "tib",
+    "rows": [
+     {
+      "name": "",
+      "hosts": "4",
+      "sockets": "2",
+      "cores": "16",
+      "raw": "61,44"
+     },
+     {
+      "name": "",
+      "hosts": "1",
+      "sockets": "2",
+      "cores": "16",
+      "raw": "1 234,5"
+     }
+    ]
+   },
+   [
+    160,
+    160,
+    0,
+    0,
+    160,
+    1295.94,
+    1136,
+    0
+   ]
+  ],
+  [
+   "raw 61,440 could be either: row not counted",
+   {
+    "product": "vcf",
+    "unit": "tib",
+    "rows": [
+     {
+      "name": "",
+      "hosts": "4",
+      "sockets": "2",
+      "cores": "16",
+      "raw": "0"
+     },
+     {
+      "name": "",
+      "hosts": "1",
+      "sockets": "2",
+      "cores": "16",
+      "raw": "61,440"
+     }
+    ]
+   },
+   [
+    128,
+    128,
+    0,
+    0,
+    128,
+    0,
+    0,
+    1
+   ]
+  ]
+ ],
+ "own": [
+  [
+   "VVF wld01 short on its own cores, mgmt too",
+   {
+    "product": "vvf",
+    "unit": "tib",
+    "rows": [
+     {
+      "name": "mgmt",
+      "hosts": "4",
+      "sockets": "2",
+      "cores": "16",
+      "raw": "61.44"
+     },
+     {
+      "name": "wld01",
+      "hosts": "6",
+      "sockets": "2",
+      "cores": "24",
+      "raw": "184.32"
+     }
+    ]
+   },
+   [
+    30,
+    113
+   ]
+  ],
+  [
+   "VCF mgmt + wld01: no cluster short",
+   {
+    "product": "vcf",
+    "unit": "tib",
+    "rows": [
+     {
+      "name": "",
+      "hosts": "4",
+      "sockets": "2",
+      "cores": "16",
+      "raw": "61.44"
+     },
+     {
+      "name": "",
+      "hosts": "6",
+      "sockets": "2",
+      "cores": "24",
+      "raw": "184.32"
+     }
+    ]
+   },
+   [
+    0,
+    0
+   ]
+  ]
+ ],
+ "cpu": [
+  [
+   "Intel(R) Xeon(R) Gold 6430",
+   "Intel Xeon Gold 6430|32"
+  ],
+  [
+   "Intel(R) Xeon(R) Gold 6130 CPU @ 2.10GHz",
+   "Intel Xeon Gold 6130|16"
+  ],
+  [
+   "Intel(R) Xeon(R) Platinum 8480+",
+   "Intel Xeon Platinum 8480+|56"
+  ],
+  [
+   "xeon 6980p",
+   "Intel Xeon 6980P|128"
+  ],
+  [
+   "6990E+",
+   "Intel Xeon 6990E+|288"
+  ],
+  [
+   "8380",
+   "Intel Xeon Platinum 8380|40"
+  ],
+  [
+   "AMD EPYC 9654 96-Core Processor",
+   "AMD EPYC 9654|96"
+  ],
+  [
+   "EPYC 7H12",
+   "AMD EPYC 7H12|64"
+  ],
+  [
+   "epyc 9965",
+   "AMD EPYC 9965|192"
+  ],
+  [
+   "Silver 4114",
+   "Intel Xeon Silver 4114|10"
+  ],
+  [
+   "6503P",
+   "Intel Xeon 6503P|8"
+  ],
+  [
+   "6980",
+   "none|2"
+  ],
+  [
+   "Intel® Xeon® Gold 6430 Processor (60M Cache, 2.10 GHz)",
+   "Intel Xeon Gold 6430|32"
+  ],
+  [
+   "Intel Xeon 6 6787P",
+   "Intel Xeon 6787P|86"
+  ],
+  [
+   "Xeon 6+ 6990E+",
+   "Intel Xeon 6990E+|288"
+  ],
+  [
+   "Intel(R) Xeon(R) Silver 4314 CPU @ 2.40GHz",
+   "Intel Xeon Silver 4314|16"
+  ],
+  [
+   "AMD EPYC 9354P 32-Core Processor",
+   "AMD EPYC 9354P|32"
+  ],
+  [
+   "Platinum 6430",
+   "none|1"
+  ],
+  [
+   "Gold 6542",
+   "none|1"
+  ],
+  [
+   "Xeon E5-2690 v4",
+   "none|0"
+  ]
+ ],
+ "paths": [
+  {
+   "from": "5.0",
+   "to": "9.0",
+   "len": false,
+   "want": [
+    "5.0",
+    "9.0"
+   ]
+  },
+  {
+   "from": "5.1.1",
+   "to": "9.0.2",
+   "len": false,
+   "want": [
+    "5.1.1",
+    "9.0.2"
+   ]
+  },
+  {
+   "from": "4.5",
+   "to": "9.0",
+   "len": false,
+   "want": [
+    "4.5",
+    "5.0",
+    "9.0"
+   ]
+  },
+  {
+   "from": "5.2.4",
+   "to": "9.1",
+   "len": false,
+   "want": null
+  },
+  {
+   "from": "5.2.4",
+   "to": "9.1.1",
+   "len": false,
+   "want": [
+    "5.2.4",
+    "9.1.1"
+   ]
+  },
+  {
+   "from": "5.2.2",
+   "to": "9.0",
+   "len": false,
+   "want": null
+  },
+  {
+   "from": "5.2.2",
+   "to": "9.0.1",
+   "len": false,
+   "want": [
+    "5.2.2",
+    "9.0.1"
+   ]
+  },
+  {
+   "from": "5.2.3",
+   "to": "9.0.2",
+   "len": false,
+   "want": null
+  },
+  {
+   "from": "5.2.3",
+   "to": "9.1",
+   "len": false,
+   "want": [
+    "5.2.3",
+    "9.1"
+   ]
+  },
+  {
+   "from": "5.1",
+   "to": "9.1",
+   "len": false,
+   "want": [
+    "5.1",
+    "5.2",
+    "9.1"
+   ]
+  },
+  {
+   "from": "4.0",
+   "to": "9.1.1",
+   "len": false,
+   "want": [
+    "4.0",
+    "4.1",
+    "4.4",
+    "4.5",
+    "5.2",
+    "9.1.1"
+   ]
+  },
+  {
+   "from": "4.3",
+   "to": "5.0",
+   "len": false,
+   "want": [
+    "4.3",
+    "5.0"
+   ]
+  },
+  {
+   "from": "4.4",
+   "to": "5.1.1",
+   "len": false,
+   "want": [
+    "4.4",
+    "5.1.1"
+   ]
+  },
+  {
+   "from": "4.5",
+   "to": "5.2.1",
+   "len": false,
+   "want": [
+    "4.5",
+    "5.2.1"
+   ]
+  },
+  {
+   "from": "4.2",
+   "to": "4.5",
+   "len": true,
+   "want": 3
+  },
+  {
+   "from": "5.2.4",
+   "to": "9.1.2",
+   "len": false,
+   "want": [
+    "5.2.4",
+    "9.1.2"
+   ]
+  },
+  {
+   "from": "9.0",
+   "to": "9.1.2",
+   "len": false,
+   "want": [
+    "9.0",
+    "9.1.2"
+   ]
+  },
+  {
+   "from": "9.1",
+   "to": "9.1.2",
+   "len": false,
+   "want": [
+    "9.1",
+    "9.1.2"
+   ]
+  },
+  {
+   "from": "9.1.1",
+   "to": "9.1.2",
+   "len": false,
+   "want": [
+    "9.1.1",
+    "9.1.2"
+   ]
+  },
+  {
+   "from": "5.1",
+   "to": "9.1.2",
+   "len": false,
+   "want": [
+    "5.1",
+    "5.2",
+    "9.1.2"
+   ]
+  },
+  {
+   "from": "5.2.5",
+   "to": "9.1.1",
+   "len": false,
+   "want": null
+  },
+  {
+   "from": "5.2.5",
+   "to": "9.1.2",
+   "len": false,
+   "want": [
+    "5.2.5",
+    "9.1.2"
+   ]
+  },
+  {
+   "from": "5.2.4",
+   "to": "5.2.5",
+   "len": false,
+   "want": [
+    "5.2.4",
+    "5.2.5"
+   ]
+  }
+ ]
+}
